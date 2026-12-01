@@ -1,5 +1,7 @@
 # Brasil, Recife, Rua Doutor Gustavo Pinto
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24731889.svg)](https://doi.org/10.5281/zenodo.24731889)
+
 **FloodCar in-vehicle road-flood dataset.** Every frame of one smartphone video recorded from inside a car in
 Recife, Pernambuco (PE), Brazil, in two versions: the original frame and the frame processed by the
 FloodCar road-condition model (instance masks, class and confidence). The original video is attached to the
@@ -31,7 +33,7 @@ anonimizacao.json   frame count, frame rate, size and number of blurred areas
 CITATION.cff  citation metadata
 ```
 
-**Video:** [`brasil-recife-rua-doutor-gustavo-pinto.mov`](https://github.com/ygsl2/brasil-recife-rua-doutor-gustavo-pinto/releases/download/v1.0/brasil-recife-rua-doutor-gustavo-pinto.mov) in the [v1.0 release](https://github.com/ygsl2/brasil-recife-rua-doutor-gustavo-pinto/releases/tag/v1.0). It is the original recording
+**Video:** [`brasil-recife-rua-doutor-gustavo-pinto.mov`](https://github.com/ygsl2/brasil-recife-rua-doutor-gustavo-pinto/releases/download/v1.0.1/brasil-recife-rua-doutor-gustavo-pinto.mov) in the [v1.0.1 release](https://github.com/ygsl2/brasil-recife-rua-doutor-gustavo-pinto/releases/tag/v1.0.1). It is the original recording
 with the same blurring, original audio and the original metadata (date and GPS). Videos are attached to
 releases instead of the repository because GitHub limits repository files to 100 MB.
 
@@ -71,15 +73,17 @@ want an area removed, please open an issue.
 
 ## How to cite
 
-de Lima, Y.G.S., Cavalcanti, D.J.M.: Brasil, Recife, Rua Doutor Gustavo Pinto: FloodCar in-vehicle road-flood dataset (v1.0). GitHub (2026). https://github.com/ygsl2/brasil-recife-rua-doutor-gustavo-pinto
+de Lima, Y.G.S., Cavalcanti, D.J.M.: Brasil, Recife, Rua Doutor Gustavo Pinto: FloodCar in-vehicle road-flood dataset (v1.0.1). Zenodo (2026). https://doi.org/10.5281/zenodo.24731889
 
 ```bibtex
 @misc{floodcar_brasil_recife_rua_doutor_gustavo_pinto,
   author       = {de Lima, Yulle Gustavo Siqueira and Cavalcanti, David Junio Mota},
   title        = {Brasil, Recife, Rua Doutor Gustavo Pinto: FloodCar in-vehicle road-flood dataset},
   year         = {2026},
-  version      = {v1.0},
-  url          = {https://github.com/ygsl2/brasil-recife-rua-doutor-gustavo-pinto}
+  publisher    = {Zenodo},
+  version      = {v1.0.1},
+  doi          = {10.5281/zenodo.24731889},
+  url          = {https://doi.org/10.5281/zenodo.24731889}
 }
 ```
 
@@ -94,5 +98,5 @@ purpose, including commercially, as long as you cite the dataset as above.
 
 Todos os quadros de um vídeo gravado por celular de dentro de um carro em Recife – PE, Brasil, na Rua Doutor Gustavo Pinto (Jardim São Paulo), num trecho alagado da rua, em duas versões: o quadro original (`original/`) e o quadro processado
 pelo modelo FloodCar v5c (`processado/`, máscaras, classe e confiança, τ = 0,40). É o percurso usado na avaliação do FloodCar no artigo dos autores. O vídeo original está anexado à
-[release v1.0](https://github.com/ygsl2/brasil-recife-rua-doutor-gustavo-pinto/releases/tag/v1.0). Rostos e placas de veículos estão borrados em todos os arquivos. Licença CC BY 4.0:
+[release v1.0.1](https://github.com/ygsl2/brasil-recife-rua-doutor-gustavo-pinto/releases/tag/v1.0.1). Rostos e placas de veículos estão borrados em todos os arquivos. Licença CC BY 4.0:
 pode usar, inclusive comercialmente, desde que cite o dataset.
