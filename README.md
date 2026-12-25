@@ -73,11 +73,11 @@ want an area removed, please open an issue.
 
 ## How to cite
 
-de Lima, Y.G.S., Cavalcanti, D.J.M.: Brasil, Recife, Rua Doutor Gustavo Pinto: FloodCar in-vehicle road-flood dataset (v1.0.1). Zenodo (2026). https://doi.org/10.5281/zenodo.24731889
+Lima, Y.G.S., Cavalcanti, D.J.M.: Brasil, Recife, Rua Doutor Gustavo Pinto: FloodCar in-vehicle road-flood dataset (v1.0.1). Zenodo (2026). https://doi.org/10.5281/zenodo.24731889
 
 ```bibtex
 @misc{floodcar_brasil_recife_rua_doutor_gustavo_pinto,
-  author       = {de Lima, Yulle Gustavo Siqueira and Cavalcanti, David Junio Mota},
+  author       = {Lima, Yulle Gustavo Siqueira and Cavalcanti, David Junio Mota},
   title        = {Brasil, Recife, Rua Doutor Gustavo Pinto: FloodCar in-vehicle road-flood dataset},
   year         = {2026},
   publisher    = {Zenodo},
